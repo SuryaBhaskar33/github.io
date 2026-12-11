@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 104 104" role="img" aria-label="PINK NOTE" focusable="false">
+  <defs>
+    <linearGradient id="m-silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#E6E6EA"/><stop offset="1" stop-color="#BDBDC6"/>
+    </linearGradient>
+    <linearGradient id="m-pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FB2563"/><stop offset=".6" stop-color="#DE0D46"/><stop offset="1" stop-color="#B90937"/>
+    </linearGradient>
+    <linearGradient id="m-flap" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A9E"/><stop offset="1" stop-color="#F0386B"/>
+    </linearGradient>
+    <mask id="m-ring" maskUnits="userSpaceOnUse" x="-2" y="-2" width="104" height="104">
+      <rect x="-2" y="-2" width="104" height="104" fill="#fff"/>
+      <rect x="31" y="31" width="38" height="38" rx="10" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#m-ring)">
+    <path class="pn-tile pn-tile--tl" style="--i:0" fill="url(#m-silver)" d="M13 0H33L46 13V33L33 46H13L0 33V13Z"/>
+    <g class="pn-tile pn-tile--tr" style="--i:1">
+      <path fill="url(#m-pink)" d="M67 0H86L100 14V33L87 46H67L54 33V13Z"/>
+      <path class="pn-peel" fill="url(#m-flap)" d="M86 0L100 14H88.5A2.5 2.5 0 0 1 86 11.5Z"/>
+    </g>
+    <path class="pn-tile pn-tile--bl" style="--i:2" fill="url(#m-silver)" d="M13 54H33L46 67V87L33 100H13L0 87V67Z"/>
+    <path class="pn-tile pn-tile--br" style="--i:3" fill="url(#m-silver)" d="M67 54H87L100 67V87L87 100H67L54 87V67Z"/>
+  </g>
+  <rect class="pn-tile pn-tile--c" style="--i:4" x="37" y="37" width="26" height="26" rx="6" fill="url(#m-silver)"/>
+</svg>
